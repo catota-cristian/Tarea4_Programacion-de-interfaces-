@@ -1,0 +1,16 @@
+[
+  {
+    "nombre": "Cristian Catota",
+    "telefono": "09983963915",
+    "email": "ccatotaq@est.ups.edu.ec",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "nombre": "alexandra camila",
+    "telefono": "0996587125",
+    "email": "camila1234@gmail.com",
+    "categoria": "Familia",
+    "favorito": false
+  }
+]
